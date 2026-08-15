@@ -1,0 +1,7 @@
+{
+  "name": "api-status-dashboard",
+  "title": "API Status Dashboard",
+  "description": "Runs configurable status checks against entered URLs from the browser.",
+  "kind": "web",
+  "index": 76
+}
